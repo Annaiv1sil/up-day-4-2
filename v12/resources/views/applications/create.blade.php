@@ -3,21 +3,21 @@
 <div class="row justify-content-center">
     <div class="col-md-6">
         <div class="card shadow-sm">
-            <div class="card-header bg-white fw-bold">Формирование заявки на обучение</div>
+            <div class="card-header fw-bold">Бронирование помещения для конференции</div>
             <div class="card-body">
                 <form method="POST" action="{{ route('applications.store') }}">
                     @csrf
                     <div class="mb-3">
-                        <label class="form-label">Выберите вид курса</label>
+                        <label class="form-label">Выберите помещение</label>
                         <select name="course_type" class="form-select" required>
-                            <option value="Курсы повышения квалификации">Курсы повышения квалификации</option>
-                            <option value="Курсы переподготовки">Курсы переподготовки</option>
-                            <option value="Курсы по охране труда">Курсы по охране труда</option>
+                            <option value="Аудитория">Аудитория</option>
+                            <option value="Коворкинг">Коворкинг</option>
+                            <option value="Кинозал">Кинозал</option>
                         </select>
                     </div>
 
                     <div class="mb-3">
-                        <label class="form-label">Удобная дата начала обучения</label>
+                        <label class="form-label">Удобная дата начала конференции</label>
                         <input type="date" name="start_date" class="form-control" required>
                     </div>
 
@@ -30,7 +30,7 @@
                         </select>
                     </div>
 
-                    <button type="submit" class="btn btn-primary w-100">Отправить заявку</button>
+                    <button type="submit" class="btn btn-accent w-100">Отправить заявку</button>
                 </form>
             </div>
         </div>

@@ -2,7 +2,7 @@
 @section('content')
 <div class="d-flex justify-content-between align-items-center mb-3">
     <h3>Личный кабинет ({{ Auth::user()->fio }})</h3>
-    <a href="{{ route('applications.create') }}" class="btn btn-success">+ Оформить новую заявку</a>
+    <a href="{{ route('applications.create') }}" class="btn btn-primary">Забронировать помещение</a>
 </div>
 
 <div class="card shadow-sm mb-4">
@@ -25,7 +25,11 @@
                         <td>{{ $app->course_type }}</td>
                         <td>{{ $app->start_date }}</td>
                         <td>{{ $app->payment_method }}</td>
-                        <td><span class="badge bg-info text-dark">{{ $app->status }}</span></td>
+                        <td>
+                            <span class="badge {{ $app->status === 'Мероприятие завершено' ? 'bg-danger' : 'bg-success' }}">
+                                {{ $app->status }}
+                            </span>
+                        </td>
                     </tr>
                 @empty
                     <tr><td colspan="5" class="text-center py-3 text-muted">У вас пока нет заявок</td></tr>

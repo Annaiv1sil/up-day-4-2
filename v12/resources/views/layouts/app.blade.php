@@ -3,74 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Учусь.РФ — Портал онлайн-курсов</title>
+    <title>Конференции.РФ — Бронирование помещений</title>
     <link href="/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://googleapis.com" rel="stylesheet">
     <style>
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Roboto', sans-serif;
             font-size: 16px;
             font-weight: 400;
-            background-color: #ced4da !important;
-            color: #212529;
+            background-color: #CED4DA !important;
+            color: #343A40;
         }
         h1 { font-size: 36px; font-weight: 700; }
-        h2 { font-size: 24px; font-weight: 500; }
-        h3 { font-size: 18px; font-weight: 500; }
+        h2 { font-size: 24px; font-weight: 600; }
+        h3 { font-size: 18px; font-weight: 600; }
         small, .form-text, .invalid-feedback {
             font-size: 12px;
             font-weight: 300;
         }
         .navbar-custom {
-            background-color: #007bff;
-            border-bottom: 3px solid #0d47a1;
+            background-color: #343A40;
+            border-bottom: 3px solid #28A745;
         }
         .navbar-custom .navbar-brand,
         .navbar-custom .navbar-text {
-            color: #ffffff;
+            color: #FFFFFF;
         }
         .card {
-            background-color: #dee2e6;
-            border: 1px solid #0d47a1;
+            background-color: #FFFFFF;
+            border: 1px solid #343A40;
         }
         .card-header {
-            background-color: #007bff !important;
-            color: #ffffff !important;
-            font-weight: 500;
+            background-color: #343A40 !important;
+            color: #FFFFFF !important;
+            font-weight: 600;
         }
-        .btn-primary {
-            background-color: #007bff;
-            border-color: #007bff;
-            color: #ffffff;
+        .btn-primary, .btn-accent {
+            background-color: #28A745;
+            border-color: #28A745;
+            color: #FFFFFF;
         }
-        .btn-primary:hover, .btn-primary:focus {
-            background-color: #0d47a1;
-            border-color: #0d47a1;
-            color: #ffffff;
-        }
-        .btn-accent {
-            background-color: #0d47a1;
-            border-color: #0d47a1;
-            color: #ffffff;
-        }
-        .btn-accent:hover {
-            background-color: #007bff;
-            border-color: #007bff;
-            color: #ffffff;
-        }
-        .table {
-            background-color: #ffffff;
+        .btn-primary:hover, .btn-accent:hover {
+            background-color: #218838;
+            border-color: #1e7e34;
+            color: #FFFFFF;
         }
     </style>
 </head>
 <body>
 <nav class="navbar navbar-expand-lg navbar-custom mb-4">
     <div class="container">
-        <a class="navbar-brand fw-bold" href="{{ route('cabinet') }}">Учусь.РФ</a>
+        <a class="navbar-brand fw-bold" href="{{ route('cabinet') }}">Конференции.РФ</a>
         <div class="d-flex gap-2 align-items-center">
             @auth
                 <a href="{{ route('cabinet') }}" class="btn btn-outline-light btn-sm">Личный кабинет</a>
-                <a href="{{ route('applications.create') }}" class="btn btn-accent btn-sm">Подать заявку</a>
+                <a href="{{ route('applications.create') }}" class="btn btn-accent btn-sm">Забронировать помещение</a>
                 <form action="{{ route('logout') }}" method="POST" class="d-inline">
                     @csrf
                     <button class="btn btn-light btn-sm">Выйти</button>

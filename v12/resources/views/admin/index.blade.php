@@ -9,8 +9,8 @@
                 <tr>
                     <th>ID</th>
                     <th>ФИО / Контакты</th>
-                    <th>Курс</th>
-                    <th>Дата старта</th>
+                    <th>Помещение</th>
+                    <th>Дата конференции</th>
                     <th>Оплата</th>
                     <th>Статус заявки</th>
                 </tr>
@@ -33,8 +33,8 @@
                                 @method('PATCH')
                                 <select name="status" class="form-select form-select-sm">
                                     <option value="Новая" {{ $app->status === 'Новая' ? 'selected' : '' }}>Новая</option>
-                                    <option value="Идет обучение" {{ $app->status === 'Идет обучение' ? 'selected' : '' }}>Идет обучение</option>
-                                    <option value="Обучение завершено" {{ $app->status === 'Обучение завершено' ? 'selected' : '' }}>Обучение завершено</option>
+                                    <option value="Мероприятие назначенно" {{ $app->status === 'Мероприятие назначенно' ? 'selected' : '' }}>Мероприятие назначенно</option>
+                                    <option value="Мероприятие завершено" {{ $app->status === 'Мероприятие завершено' ? 'selected' : '' }}>Мероприятие завершено</option>
                                 </select>
                                 <button class="btn btn-sm btn-primary">Сохранить</button>
                             </form>

@@ -3,7 +3,7 @@
 <div class="row justify-content-center">
     <div class="col-md-6">
         <div class="card shadow-sm">
-            <div class="card-header bg-white fw-bold">Регистрация в системе «Учусь.РФ»</div>
+            <div class="card-header bg-white fw-bold">Регистрация в системе «Конференции.РФ»</div>
             <div class="card-body">
                 @if($errors->any())
                     <div class="alert alert-danger">
