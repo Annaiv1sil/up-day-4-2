@@ -24,7 +24,7 @@ class AdminController extends Controller
         }
 
         $request->validate([
-            'status' => ['required', 'in:Новая,Идет обучение,Обучение завершено'],
+            'status' => ['required', 'in:Новая,Мероприятие назначенно,Мероприятие завершено'],
         ]);
 
         $application->update(['status' => $request->status]);
